@@ -1,19 +1,19 @@
 {
-    "version": "0.22.6.1",
+    "version": "0.22.7.1",
     "description": "Bullshit-free web browser, based on Chromium. Follows imput's ethics and norms.",
     "homepage": "https://github.com/imputnet/helium-windows",
     "license": "GPL-3.0-only",
     "icon": "https://raw.githubusercontent.com/Jasdeep-Dhillon/helium-scoop/refs/heads/main/helium_grayscale.ico",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.6.1/helium_0.22.6.1_x64-mini-installer.exe",
-            "post_install": "& $dir/helium_0.22.6.1_x64-mini-installer.exe",
-            "hash": "879ad4163f17007221255276ef28251357bc9474dc1ce251224f5e8a3fffbb68"
+            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_x64-mini-installer.exe",
+            "post_install": "& $dir/helium_0.22.7.1_x64-mini-installer.exe",
+            "hash": "c82488ded40be91b66672d72882085586253a2485da1d02abb08ee7bda556cec"
         },
         "arm64": {
-            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.6.1/helium_0.22.6.1_arm64-mini-installer.exe",
-            "post_install": "& $dir/helium_0.22.6.1_arm64-mini-installer.exe",
-            "hash": "d719da40e71e2a57d2b90af061c8f41035ce17f3674dcd14ce65ff81e140a98e"
+            "url": "https://github.com/imputnet/helium-windows/releases/download/0.22.7.1/helium_0.22.7.1_arm64-mini-installer.exe",
+            "post_install": "& $dir/helium_0.22.7.1_arm64-mini-installer.exe",
+            "hash": "edf7a60a2c166d037558886f51d79686b414ec8a60fe3fb1afe739aa3fd84687"
         }
     },
     "checkver": "github",
